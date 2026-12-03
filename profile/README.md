@@ -12,6 +12,7 @@
   <a href="https://krova.cloud/developers">Developer tools</a> ·
   <a href="https://krova.cloud/brand">Brand</a> ·
   <a href="https://x.com/krovacloud">@krovacloud</a> ·
+  <a href="https://discord.gg/jy39V9M3Qz">Discord</a> ·
   <a href="mailto:support@krova.cloud">Support</a>
 </p>
 
