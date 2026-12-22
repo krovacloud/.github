@@ -32,7 +32,7 @@ Out of scope: vulnerabilities in third-party dependencies. Please report those u
 
 ## Handling API keys and secrets
 
-Krova Cloud API keys (`kro_...`) grant access scoped to a Space. Treat them as secrets:
+Krova Cloud API keys (`kro_...`) grant access scoped to a Space, or to one Cube in it. Treat them as secrets:
 
 - Never commit keys to source control or embed them in client-side or browser bundles.
 - Load keys from environment variables or a secrets manager.
