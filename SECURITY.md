@@ -10,7 +10,7 @@ Security fixes are applied to the **latest published version** of each package o
 
 If you find a security vulnerability in any of our repositories, or in Krova Cloud itself, please tell us before you tell anyone else, and report it **privately**. Do **not** open a public GitHub issue, discussion or pull request.
 
-Email **security@krova.cloud** with:
+Email **support@krova.cloud** with:
 
 - The affected repository, package or service, and the version.
 - A description of the issue and its potential impact.
